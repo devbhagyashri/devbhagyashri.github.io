@@ -31,21 +31,25 @@
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
     document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
 
-    var links = {};
-    document.querySelectorAll('.nav__links a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        var a = links[e.target.id];
-        if (a && e.isIntersecting) {
-          Object.keys(links).forEach(function (k) { links[k].classList.remove('is-active'); });
-          a.classList.add('is-active');
-        }
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    Object.keys(links).forEach(function (id) { var s = document.getElementById(id); if (s) spy.observe(s); });
   } else {
     document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-in'); });
   }
+
+  // Active nav link: the last section whose top has passed 40% of the viewport.
+  // Nothing is active while the hero is in view; Contact wins at the very bottom.
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav__links a'));
+  var sections = navLinks.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function spy() {
+    ticking = false;
+    var line = window.innerHeight * 0.4, active = -1;
+    sections.forEach(function (s, i) { if (s && s.getBoundingClientRect().top <= line) active = i; });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) active = sections.length - 1;
+    navLinks.forEach(function (a, i) { a.classList.toggle('is-active', i === active); });
+  }
+  spy();
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(spy); } }, { passive: true });
+  window.addEventListener('resize', spy);
 
   document.getElementById('year').textContent = new Date().getFullYear();
 })();

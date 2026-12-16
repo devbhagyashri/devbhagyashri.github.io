@@ -343,3 +343,6 @@ ul, ol { list-style: none; }
   .brand__name { display: none; }
   .footer { flex-direction: column; }
 }
+
+.btn--link { padding-inline: .6rem; color: var(--ink-2); }
+.btn--link:hover { color: var(--accent); }

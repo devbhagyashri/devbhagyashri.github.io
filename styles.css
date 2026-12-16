@@ -346,3 +346,10 @@ ul, ol { list-style: none; }
 
 .btn--link { padding-inline: .6rem; color: var(--ink-2); }
 .btn--link:hover { color: var(--accent); }
+
+.now__head { display: flex; align-items: center; gap: 1rem; }
+.now__photo {
+  flex: none; width: 88px; height: 88px; border-radius: 50%; object-fit: cover;
+  box-shadow: 0 0 0 3px var(--surface), 0 0 0 4px var(--line);
+}
+.now__head .now__role { margin-top: .35rem; }

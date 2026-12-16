@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bhagyashri Mande · Senior Frontend Developer</title>
+  <meta name="description" content="Senior Frontend Developer in Stockholm with 15+ years building accessible, well-tested web apps in React, TypeScript, Next.js and Angular.">
+  <meta name="theme-color" content="#f5f2ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1514" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Bhagyashri Mande · Senior Frontend Developer">
+  <meta property="og:description" content="15+ years building accessible, well-tested web apps in React, TypeScript, Next.js and Angular.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://devbhagyashri.github.io/">
+  <link rel="canonical" href="https://devbhagyashri.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bhagyashri Mande",
+    "jobTitle": "Senior Frontend Developer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Stockholm", "addressCountry": "SE" },
+    "url": "https://devbhagyashri.github.io/",
+    "sameAs": ["https://github.com/devbhagyashri", "https://www.linkedin.com/in/bhagyashri-mande-31908915/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#top" aria-label="Bhagyashri Mande, back to top">
+        <span class="brand__mark" aria-hidden="true">BM</span>
+        <span class="brand__name">Bhagyashri Mande</span>
+      </a>
+      <nav aria-label="Sections">
+        <ul class="nav__links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme" type="button" aria-label="Switch colour theme">
+        <svg class="theme__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        <svg class="theme__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Senior Frontend Developer · Stockholm, Sweden</p>
+        <h1 id="hero-title" class="hero__title">
+          I build interfaces people <em>can rely on</em>.
+        </h1>
+        <p class="hero__lede">
+          For 15+ years I've built scalable, accessible and well-tested web apps with React, TypeScript, Next.js and Angular,
+          most recently a HIPAA-compliant healthcare platform and a voice-enabled AI benefits assistant.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="mailto:bhagya.mande28@gmail.com">Get in touch</a>
+          <a class="btn btn--ghost" href="#work">See my work <span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="socials" aria-label="Profiles">
+          <li><a href="https://github.com/devbhagyashri" rel="me">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/bhagyashri-mande-31908915/" rel="me">LinkedIn</a></li>
+          <li><a href="mailto:bhagya.mande28@gmail.com">bhagya.mande28@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <aside class="now" aria-label="Currently">
+        <p class="now__label">Now</p>
+        <p class="now__role">Senior Frontend Developer<br><span>ITO Health · Remote</span></p>
+        <ul class="now__list">
+          <li>
+            <strong>HealthEligible</strong>
+            <span>Voice-enabled AI assistant for SNAP, Medicaid and child care eligibility</span>
+          </li>
+          <li>
+            <strong>HealthBase</strong>
+            <span>Multi-tenant SaaS for patient screening, outreach and reporting</span>
+          </li>
+        </ul>
+        <div class="now__stats">
+          <div><b>15+</b><span>years</span></div>
+          <div><b>7</b><span>companies</span></div>
+          <div><b>2</b><span>countries</span></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Strengths -->
+    <section class="strengths wrap" aria-label="What I focus on">
+      <article class="strength reveal">
+        <span class="strength__num">01</span>
+        <h2>Accessible by default</h2>
+        <p>WCAG-conformant UIs checked with axe-core in Playwright, plus i18n, including a full Spanish translation down to voice.</p>
+      </article>
+      <article class="strength reveal">
+        <span class="strength__num">02</span>
+        <h2>Shared component systems</h2>
+        <p>Reusable libraries in Storybook: data tables, selects, editors and a JSON-schema form builder used across apps.</p>
+      </article>
+      <article class="strength reveal">
+        <span class="strength__num">03</span>
+        <h2>Tested end to end</h2>
+        <p>Vitest, Testing Library and MSW for units, Playwright for flows, with test-first work from my earliest projects onward.</p>
+      </article>
+      <article class="strength reveal">
+        <span class="strength__num">04</span>
+        <h2>Leading frontend teams</h2>
+        <p>Led teams at Capgemini and EZDI: planning, code reviews, sprint delivery and technical interviews.</p>
+      </article>
+    </section>
+
+    <!-- Selected work -->
+    <section class="section wrap" id="work" aria-labelledby="work-title">
+      <div class="section__head">
+        <p class="kicker">Selected work</p>
+        <h2 id="work-title" class="section__title">Products I've helped ship</h2>
+      </div>
+
+      <div class="work">
+        <article class="card card--feature reveal">
+          <div class="card__meta"><span>ITO Health</span><span>2025 – now</span></div>
+          <h3>HealthEligible</h3>
+          <p class="card__lede">An AI-powered, voice-enabled assistant that helps Rhode Island residents check eligibility for SNAP, Medicaid, RI Works and child care assistance.</p>
+          <ul class="card__points">
+            <li>Streaming chat intake with quick replies, an eligibility drawer and a summary of results for each household member</li>
+            <li>Voice in and out with Silero voice activity detection, and text-to-speech fixed on iPhone</li>
+            <li>Full Spanish translation with i18next; WCAG-conformant, verified with axe-core tests</li>
+            <li>PostHog funnels, SEO prerendering, structured data, and share and export of results</li>
+          </ul>
+          <ul class="chips" aria-label="Tech">
+            <li>React 19</li><li>TypeScript</li><li>Tailwind v4</li><li>shadcn</li><li>TanStack Query</li><li>i18next</li><li>Playwright</li>
+          </ul>
+        </article>
+
+        <article class="card card--feature reveal">
+          <div class="card__meta"><span>ITO Health</span><span>2024 – now</span></div>
+          <h3>HealthBase</h3>
+          <p class="card__lede">A HIPAA-compliant, multi-tenant SaaS platform for patient screening, outreach, Medicaid coverage tracking and reporting.</p>
+          <ul class="card__points">
+            <li>Patient list and profile, households, encounters and timeline, document upload, and organization branding</li>
+            <li>Shared UI library components and a JSON-schema form builder used across apps</li>
+            <li>Field validation, read-only states, and save failures with retry and clear error messages</li>
+            <li>Raised test coverage with Vitest, MSW and Playwright</li>
+          </ul>
+          <ul class="chips" aria-label="Tech">
+            <li>React</li><li>Redux Toolkit</li><li>RTK Query</li><li>Formik</li><li>AWS Cognito</li><li>Storybook</li><li>Vitest</li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__meta"><span>Fleetm8</span><span>2024</span></div>
+          <h3>Maritime fleet insights</h3>
+          <p>Turned automated ship data into visual insights for energy efficiency: grouped trips, distances, speed and nautical-mile details on OpenStreetMap, as a React PWA.</p>
+          <ul class="chips" aria-label="Tech"><li>React</li><li>React Query</li><li>Tailwind</li><li>PWA</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__meta"><span>2MNordics</span><span>2023 – 24</span></div>
+          <h3>Skolanalys</h3>
+          <p>An analytics tool that helps Swedish schools turn performance data into action. I built new features and modularized the Next.js frontend.</p>
+          <ul class="chips" aria-label="Tech"><li>Next.js</li><li>Chakra UI</li><li>Recharts</li><li>Azure DevOps</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__meta"><span>Capgemini · Baker Hughes</span><span>36 months</span></div>
+          <h3>Repair One Portal</h3>
+          <p>An ERP for the machine repair life cycle, proposals and SOWs. Responsive Angular layouts, Java API integration, and tests in Karma and Robot Framework.</p>
+          <ul class="chips" aria-label="Tech"><li>Angular</li><li>TypeScript</li><li>Robot Framework</li><li>Jenkins</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__meta"><span>Capgemini · Sky</span><span>18 months</span></div>
+          <h3>Sky AdSmart</h3>
+          <p>Customer segment management for dynamic TV ad targeting, with progress charts and reports, built in React and TypeScript.</p>
+          <ul class="chips" aria-label="Tech"><li>React</li><li>TypeScript</li><li>Charts</li></ul>
+        </article>
+      </div>
+
+      <div class="oss">
+        <h3 class="oss__title">On GitHub</h3>
+        <ul class="oss__list">
+          <li class="reveal">
+            <a href="https://github.com/devbhagyashri/Nextjs-marketplace">
+              <span class="oss__name">Company Marketplace <span class="arrow" aria-hidden="true">↗</span></span>
+              <span class="oss__desc">Next.js 15, Supabase auth and storage, filters and seller dashboard</span>
+            </a>
+            <a class="oss__live" href="https://marketplace-app-silk-seven.vercel.app">Live demo</a>
+          </li>
+          <li class="reveal">
+            <a href="https://github.com/devbhagyashri/my-boat-tracker">
+              <span class="oss__name">Boat Tracker <span class="arrow" aria-hidden="true">↗</span></span>
+              <span class="oss__desc">Real-time ship positions over WebSockets on a Leaflet map</span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://github.com/devbhagyashri/10-Pin-Bowling-Score-Calculator">
+              <span class="oss__name">10-Pin Bowling Calculator <span class="arrow" aria-hidden="true">↗</span></span>
+              <span class="oss__desc">Angular SPA built test-first with Jasmine</span>
+            </a>
+            <a class="oss__live" href="https://devbhagyashri.github.io/10-Pin-Bowling-Score-Calculator/">Live demo</a>
+          </li>
+          <li class="reveal">
+            <a href="https://github.com/devbhagyashri/dfh-react-people-tests">
+              <span class="oss__name">People Directory <span class="arrow" aria-hidden="true">↗</span></span>
+              <span class="oss__desc">React, Vite and Vitest, built test-first</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section wrap" id="experience" aria-labelledby="exp-title">
+      <div class="section__head">
+        <p class="kicker">Experience</p>
+        <h2 id="exp-title" class="section__title">Fifteen years, two countries</h2>
+      </div>
+
+      <ol class="timeline">
+        <li class="job reveal">
+          <p class="job__when">Apr 2024 – Present</p>
+          <div class="job__body">
+            <h3>Senior Frontend Developer <span>· ITO Health</span></h3>
+            <p class="job__where">Remote</p>
+            <p>I build HealthBase, a HIPAA-compliant patient screening platform, and HealthEligible, a voice-enabled AI benefits assistant. My work there spans shared components, accessibility, i18n, analytics and test coverage.</p>
+          </div>
+        </li>
+        <li class="job reveal">
+          <p class="job__when">Sep 2024 – Dec 2024</p>
+          <div class="job__body">
+            <h3>Senior Frontend Developer <span>· Fleetm8</span></h3>
+            <p class="job__where">Stockholm, Sweden</p>
+            <p>I built React PWA components from Figma designs and trip features (grouping, distances, speeds), cached ship positions locally, and connected the UI to real-time data with React Query.</p>
+          </div>
+        </li>
+        <li class="job reveal">
+          <p class="job__when">Sep 2023 – Mar 2024</p>
+          <div class="job__body">
+            <h3>Senior Frontend Software Engineer <span>· 2MNordics IT Consulting</span></h3>
+            <p class="job__where">Stockholm, Sweden</p>
+            <p>I developed features for Skolanalys, modularized the Next.js frontend, took part in architecture decisions and delivered through Azure DevOps CI/CD.</p>
+          </div>
+        </li>
+        <li class="job reveal">
+          <p class="job__when">2017 – Dec 2022</p>
+          <div class="job__body">
+            <h3>Senior Consultant <span>· Capgemini</span></h3>
+            <p class="job__where">Pune, India</p>
+            <p>I led a frontend team on Repair One Portal (Baker Hughes, GE) and Sky AdSmart, joined sprint planning and sat on the technical interview panel.</p>
+          </div>
+        </li>
+        <li class="job reveal">
+          <p class="job__when">2015 – 2017</p>
+          <div class="job__body">
+            <h3>Senior Product Engineer <span>· EZDI</span></h3>
+            <p class="job__where">Pune, India</p>
+            <p>I led the frontend team for ezMTScribes, a medical transcription platform, and docPortal, where physicians e-sign files, listen to audio and view reports.</p>
+          </div>
+        </li>
+        <li class="job reveal">
+          <p class="job__when">2011 – 2015</p>
+          <div class="job__body">
+            <h3>Senior Software Developer <span>· Razorfish (formerly Neev Technology)</span></h3>
+            <p class="job__where">Pune, India</p>
+            <p>I led development of Kanari, a cloud survey platform for restaurants with HighCharts dashboards, and built rich web and mobile UIs in AngularJS.</p>
+          </div>
+        </li>
+        <li class="job reveal">
+          <p class="job__when">2010 – 2011</p>
+          <div class="job__body">
+            <h3>Software Developer <span>· Vinznet</span></h3>
+            <p class="job__where">Pune, India</p>
+            <p>I built responsive, fast-loading web applications with AngularJS, Bootstrap and jQuery.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Skills -->
+    <section class="section wrap" id="skills" aria-labelledby="skills-title">
+      <div class="section__head">
+        <p class="kicker">Skills</p>
+        <h2 id="skills-title" class="section__title">The toolkit</h2>
+      </div>
+
+      <dl class="skills">
+        <div class="skill reveal"><dt>Languages</dt><dd>TypeScript · JavaScript (ES6+) · HTML5 · CSS3</dd></div>
+        <div class="skill reveal"><dt>Frameworks</dt><dd>React · Next.js · React Native · Angular · AngularJS · Vue.js · Ionic · Node.js</dd></div>
+        <div class="skill reveal"><dt>State &amp; data</dt><dd>Redux Toolkit · RTK Query · TanStack Query · REST APIs</dd></div>
+        <div class="skill reveal"><dt>UI &amp; design</dt><dd>Tailwind CSS · Radix UI / shadcn · Chakra UI · Storybook · Figma · PWA</dd></div>
+        <div class="skill reveal"><dt>Testing</dt><dd>Vitest · Jest · Testing Library · MSW · Playwright · axe-core · Jasmine · Karma · Robot Framework</dd></div>
+        <div class="skill reveal"><dt>Cloud &amp; tools</dt><dd>AWS (Amplify, Cognito) · Azure DevOps · GCP · GitHub · CI/CD · Jira</dd></div>
+        <div class="skill reveal"><dt>Practices</dt><dd>WCAG accessibility · i18n · analytics (PostHog) · Agile / Scrum</dd></div>
+      </dl>
+
+      <div class="creds">
+        <div class="reveal">
+          <h3>Education</h3>
+          <p><strong>Master of Computer Applications (MCA)</strong><br>University of Pune · 2007 – 2010</p>
+          <p><strong>Bachelor of Science</strong><br>University of Pune · 2004 – 2007</p>
+        </div>
+        <div class="reveal">
+          <h3>Certifications</h3>
+          <p><strong>Microsoft Certified: Azure Fundamentals</strong></p>
+          <p><strong>Capgemini Automation Engineer Practitioner</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__inner">
+        <p class="kicker">Contact</p>
+        <h2 id="contact-title" class="contact__title">Have a product that needs a <em>careful</em> frontend?</h2>
+        <p class="contact__lede">I'm based in Stockholm and open to senior frontend roles and collaborations.</p>
+        <a class="contact__mail" href="mailto:bhagya.mande28@gmail.com">bhagya.mande28@gmail.com <span aria-hidden="true">→</span></a>
+        <ul class="socials socials--contact" aria-label="Profiles">
+          <li><a href="https://www.linkedin.com/in/bhagyashri-mande-31908915/" rel="me">LinkedIn</a></li>
+          <li><a href="https://github.com/devbhagyashri" rel="me">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p>© <span id="year">2026</span> Bhagyashri Mande</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

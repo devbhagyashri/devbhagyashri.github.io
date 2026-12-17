@@ -16,6 +16,22 @@
   });
   mq.addEventListener && mq.addEventListener('change', label);
 
+  // Mobile menu: a disclosure button that shows the section links below 720px.
+  var menuBtn = document.querySelector('.menu');
+  var menuList = document.getElementById('nav-links');
+  function setMenu(open) {
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuList.classList.toggle('is-open', open);
+  }
+  menuBtn.addEventListener('click', function () { setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'); });
+  menuList.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') { setMenu(false); menuBtn.focus(); }
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.nav__menu')) setMenu(false);
+  });
+
   // Nav border once scrolled.
   var nav = document.querySelector('.nav');
   function onScroll() { nav.classList.toggle('is-scrolled', window.scrollY > 8); }
